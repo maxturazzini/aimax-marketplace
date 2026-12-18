@@ -43,6 +43,7 @@ claude plugin install <plugin-name>@aimax-marketplace   # install a specific one
 |---|---|
 | [`shareme`](plugins/shareme/) | Generates SHAREME.md companion documentation for any Claude Code skill — the standard for adopting skills consciously. |
 | [`modalita-fastidio`](plugins/modalita-fastidio/) | Annoyance mode. Flips your assistant into a shorter, faster, finish-what-was-asked working style for the rest of the session. Italian, with an English variant. |
+| [`wrapped-2026`](plugins/wrapped-2026/) | Your 2026 told by your miniMe, year-in-review style: an animated page, a shareable card and a vertical video. For AI, MAX course miniMe owners. Available until the end of 2026. |
 | [`valutazione-fv`](plugins/valutazione-fv/) | Solar PV feasibility check for a company site: net square meters, real production via the PVGIS connector, payback and cash-flow. Teaching material. |
 
 _More to come. The marketplace grows over time; run `claude plugin marketplace update aimax-marketplace` to see new additions._
