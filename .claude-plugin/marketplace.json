@@ -45,6 +45,19 @@
       "category": "workflow",
       "homepage": "https://github.com/maxturazzini/aimax-marketplace/tree/main/plugins/modalita-fastidio",
       "license": "MIT"
+    },
+    {
+      "name": "wrapped-2026",
+      "description": "Il 2026 raccontato dal tuo miniMe, come i riepiloghi di fine anno delle app di musica: conta i numeri dai file (e dai log delle sessioni, se dici sì), scrive i testi con la sua voce e monta una pagina animata e, da condividere, un post, una storia e un video verticale. Per chi ha un miniMe del corso AI, MAX. Disponibile fino a fine 2026.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Max Turazzini",
+        "url": "https://github.com/maxturazzini"
+      },
+      "source": "./plugins/wrapped-2026",
+      "category": "education",
+      "homepage": "https://github.com/maxturazzini/aimax-marketplace/tree/main/plugins/wrapped-2026",
+      "license": "MIT"
     }
   ]
 }

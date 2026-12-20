@@ -1,0 +1,22 @@
+{
+  "name": "wrapped-2026",
+  "displayName": "AI, MAX · Wrapped miniMe 2026",
+  "description": "Il 2026 raccontato dal tuo miniMe, come i riepiloghi di fine anno delle app di musica. Conta i numeri dai file e, se dici sì, dai log delle sessioni; scrive i testi con la sua voce e monta una pagina animata e, da condividere, un post, una storia e un video verticale. Per chi ha un miniMe del corso AI, MAX. Disponibile fino a fine 2026.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Max Turazzini",
+    "url": "https://github.com/maxturazzini"
+  },
+  "homepage": "https://academy.aimax.it",
+  "repository": "https://github.com/maxturazzini/aimax-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "minime",
+    "wrapped",
+    "fine-anno",
+    "academy",
+    "didattica"
+  ]
+}
